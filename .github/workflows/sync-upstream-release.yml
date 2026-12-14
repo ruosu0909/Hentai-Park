@@ -1,0 +1,30 @@
+name: Sync upstream release
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Upstream release tag to copy
+        required: true
+        default: v0.15.6
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copy release assets and notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          gh release download "$TAG" --repo twobirdsfly/Hentai-Park --dir dist
+          gh release view "$TAG" --repo twobirdsfly/Hentai-Park --json body --jq .body > notes.md
+          title=$(gh release view "$TAG" --repo twobirdsfly/Hentai-Park --json name --jq .name)
+          ls -lh dist
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$TAG" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag --title "$title" --notes-file notes.md
+          fi
