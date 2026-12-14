@@ -7,18 +7,18 @@
 <p align="center">汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。</p>
 
 <p align="center">
-  <a href="https://github.com/twobirdsfly/Hentai-Park/releases/latest"><img src="https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442" alt="Download"></a>
+  <a href="https://github.com/ruosu0909/Hentai-Park/releases/latest"><img src="https://img.shields.io/github/v/release/ruosu0909/Hentai-Park?label=Download&amp;color=C96442" alt="Download"></a>
   <img src="https://img.shields.io/badge/18%2B-Adult_content-C96442" alt="18+">
   <img src="https://img.shields.io/badge/Android_7.0%2B-333333" alt="Android 7.0+">
 </p>
 
-<p align="center"><a href="https://github.com/twobirdsfly/Hentai-Park/releases/latest">下载</a> · <a href="#screenshots">产品演示</a> · <a href="#features">功能</a> · <a href="#faq">常见问题</a> · <a href="https://github.com/twobirdsfly/Hentai-Park/issues">反馈</a></p>
+<p align="center"><a href="https://github.com/ruosu0909/Hentai-Park/releases/latest">下载</a> · <a href="#screenshots">产品演示</a> · <a href="#features">功能</a> · <a href="#faq">常见问题</a> · <a href="https://github.com/ruosu0909/Hentai-Park/issues">反馈</a></p>
 
 > **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。
 
 ## 下载与平台
 
-**[下载](https://github.com/twobirdsfly/Hentai-Park/releases/latest)**
+**[下载](https://github.com/ruosu0909/Hentai-Park/releases/latest)**
 
 HentaiPark 最初只为 Android 手机开发。**目前唯一推荐日常使用的是 Android 手机版。** 只有手机版的界面布局和操作体验经过真机实测与反复微调。Android 平板和其他各端都还处于原型验证阶段。
 
@@ -106,11 +106,11 @@ Web 备份默认包含模型连接设置和参数。导出模型 API 密钥需�
 
 ## Star History
 
-<a href="https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;Date">
+<a href="https://www.star-history.com/#ruosu0909/Hentai-Park&amp;Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date">
-    <img alt="Star 数量随日期变化" src="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date">
+    <img alt="Star 数量随日期变化" src="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date">
   </picture>
 </a>
 
@@ -120,7 +120,7 @@ Web 备份默认包含模型连接设置和参数。导出模型 API 密钥需�
 
 安卓版其实两周左右就写得差不多了，原本打算接着适配其他端，结果 Claude 封号、Gemini 隔三差五弹验证、GPT 随时降智，更新节奏拖慢了不少。目前推荐优先用安卓版。
 
-大家遇到问题欢迎提 [issue](https://github.com/twobirdsfly/Hentai-Park/issues)，也欢迎提 [PR](https://github.com/twobirdsfly/Hentai-Park/pulls) 帮助优化项目。
+大家遇到问题欢迎提 [issue](https://github.com/ruosu0909/Hentai-Park/issues)，也欢迎提 [PR](https://github.com/ruosu0909/Hentai-Park/pulls) 帮助优化项目。
 
 ---
 

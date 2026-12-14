@@ -7,18 +7,18 @@
 <p align="center">同人誌、成人アニメ、JAV、写真集、動画、小説、ゲームを横断して、お気に入りの続きを楽しめます。</p>
 
 <p align="center">
-  <a href="https://github.com/twobirdsfly/Hentai-Park/releases/latest"><img src="https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442" alt="Download"></a>
+  <a href="https://github.com/ruosu0909/Hentai-Park/releases/latest"><img src="https://img.shields.io/github/v/release/ruosu0909/Hentai-Park?label=Download&amp;color=C96442" alt="Download"></a>
   <img src="https://img.shields.io/badge/18%2B-Adult_content-C96442" alt="18+">
   <img src="https://img.shields.io/badge/Android_7.0%2B-333333" alt="Android 7.0+">
 </p>
 
-<p align="center"><a href="https://github.com/twobirdsfly/Hentai-Park/releases/latest">ダウンロード</a> · <a href="#screenshots">紹介動画</a> · <a href="#features">機能</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/twobirdsfly/Hentai-Park/issues">フィードバック</a></p>
+<p align="center"><a href="https://github.com/ruosu0909/Hentai-Park/releases/latest">ダウンロード</a> · <a href="#screenshots">紹介動画</a> · <a href="#features">機能</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/ruosu0909/Hentai-Park/issues">フィードバック</a></p>
 
 > **18+** 現地の法律で認められる成人のみ利用できます。コンテンツは第三者サイトから取得し、HentaiPark は配信元のコンテンツをホストしません。
 
 ## ダウンロードと対応環境
 
-**[ダウンロード](https://github.com/twobirdsfly/Hentai-Park/releases/latest)**
+**[ダウンロード](https://github.com/ruosu0909/Hentai-Park/releases/latest)**
 
 HentaiPark はもともと Android スマートフォン専用に作ったアプリです。**今のところ、普段使いにおすすめできるのは Android スマートフォン版だけです。** 画面の配置や操作感を実機で確かめ、細かく調整したのはこの版だけです。Android タブレットを含め、それ以外はすべて試作・検証段階です。
 
@@ -106,11 +106,11 @@ Issues にバージョン、サイト、再現手順を記載してください�
 
 ## Star History
 
-<a href="https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;Date">
+<a href="https://www.star-history.com/#ruosu0909/Hentai-Park&amp;Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date">
-    <img alt="日付ごとの Star 数" src="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date">
+    <img alt="日付ごとの Star 数" src="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date">
   </picture>
 </a>
 
@@ -120,7 +120,7 @@ Issues にバージョン、サイト、再現手順を記載してください�
 
 Android 版は実は2週間ほどでほぼできていました。その後ほかのプラットフォームにも対応するつもりでしたが、Claude にはアカウントを停止され、Gemini にはしょっちゅう認証を求められ、GPT はいつ急に話が通じなくなるかもわからず、更新のペースがだいぶ落ちました。今のところ、まずは Android 版をおすすめします。
 
-不具合を見つけたら [Issue](https://github.com/twobirdsfly/Hentai-Park/issues) で教えてください。プロジェクトを改善する [PR](https://github.com/twobirdsfly/Hentai-Park/pulls) も歓迎です。
+不具合を見つけたら [Issue](https://github.com/ruosu0909/Hentai-Park/issues) で教えてください。プロジェクトを改善する [PR](https://github.com/ruosu0909/Hentai-Park/pulls) も歓迎です。
 
 ---
 

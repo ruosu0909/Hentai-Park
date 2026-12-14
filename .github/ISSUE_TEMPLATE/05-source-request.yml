@@ -65,7 +65,7 @@ body:
       options:
         - label: 我已搜索现有 Issue，确认没有其他 Issue 申请接入该站点。
           required: true
-        - label: 我已查阅[支持的站点与服务](https://github.com/twobirdsfly/Hentai-Park/blob/main/docs/SITES.md)，本次只申请接入一个站点或服务。
+        - label: 我已查阅[支持的站点与服务](https://github.com/ruosu0909/Hentai-Park/blob/main/docs/SITES.md)，本次只申请接入一个站点或服务。
           required: true
         - label: 我已检查正文和附件，已移除账号、密码、Cookie、Token、完整签名链接、备份及其他隐私信息。
           required: true

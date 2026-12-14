@@ -7,18 +7,18 @@
 <p align="center">Browse doujinshi, hentai anime, JAV, photo galleries, videos, novels and games, then pick up where you left off.</p>
 
 <p align="center">
-  <a href="https://github.com/twobirdsfly/Hentai-Park/releases/latest"><img src="https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442" alt="Download"></a>
+  <a href="https://github.com/ruosu0909/Hentai-Park/releases/latest"><img src="https://img.shields.io/github/v/release/ruosu0909/Hentai-Park?label=Download&amp;color=C96442" alt="Download"></a>
   <img src="https://img.shields.io/badge/18%2B-Adult_content-C96442" alt="18+">
   <img src="https://img.shields.io/badge/Android_7.0%2B-333333" alt="Android 7.0+">
 </p>
 
-<p align="center"><a href="https://github.com/twobirdsfly/Hentai-Park/releases/latest">Download</a> · <a href="#screenshots">Product demo</a> · <a href="#features">Features</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/twobirdsfly/Hentai-Park/issues">Feedback</a></p>
+<p align="center"><a href="https://github.com/ruosu0909/Hentai-Park/releases/latest">Download</a> · <a href="#screenshots">Product demo</a> · <a href="#features">Features</a> · <a href="#faq">FAQ</a> · <a href="https://github.com/ruosu0909/Hentai-Park/issues">Feedback</a></p>
 
 > **18+** Adults only, where permitted by local law. Content comes from third-party sites; HentaiPark does not host it.
 
 ## Download and platforms
 
-**[Download](https://github.com/twobirdsfly/Hentai-Park/releases/latest)**
+**[Download](https://github.com/ruosu0909/Hentai-Park/releases/latest)**
 
 HentaiPark started as an app just for Android phones. **The Android phone app is still the only version I recommend for everyday use.** It’s the only one whose layout and interactions I’ve tested and fine-tuned on real devices. The Android tablet experience and every other client are still prototypes.
 
@@ -106,11 +106,11 @@ Use Issues and include the app version, site and steps to reproduce. Redact acco
 
 ## Star History
 
-<a href="https://www.star-history.com/#twobirdsfly/Hentai-Park&amp;Date">
+<a href="https://www.star-history.com/#ruosu0909/Hentai-Park&amp;Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date">
-    <img alt="Stars over time" src="https://api.star-history.com/svg?repos=twobirdsfly/Hentai-Park&amp;type=Date">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date">
+    <img alt="Stars over time" src="https://api.star-history.com/svg?repos=ruosu0909/Hentai-Park&amp;type=Date">
   </picture>
 </a>
 
@@ -120,7 +120,7 @@ It started when a friend complained about how much trouble it was to find things
 
 The Android app was mostly done in about two weeks. I planned to bring it to other platforms next, but Claude banned my account, Gemini kept asking me to verify my identity, and GPT could get dumber at any moment. That slowed updates down quite a bit. For now, I recommend starting with the Android app.
 
-If you run into a problem, please open an [issue](https://github.com/twobirdsfly/Hentai-Park/issues). [PRs](https://github.com/twobirdsfly/Hentai-Park/pulls) to improve the project are welcome too.
+If you run into a problem, please open an [issue](https://github.com/ruosu0909/Hentai-Park/issues). [PRs](https://github.com/ruosu0909/Hentai-Park/pulls) to improve the project are welcome too.
 
 ---
 
